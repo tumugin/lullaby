@@ -7,14 +7,14 @@
     </PropertyGroup>
 
     <ItemGroup>
-      <PackageReference Include="AngleSharp" Version="1.10.4" />
+      <PackageReference Include="AngleSharp" Version="1.11.1" />
       <PackageReference Include="Flurl" Version="4.0.0" />
       <PackageReference Include="IDisposableAnalyzers" Version="4.0.8">
         <PrivateAssets>all</PrivateAssets>
         <IncludeAssets>runtime; build; native; contentfiles; analyzers; buildtransitive</IncludeAssets>
       </PackageReference>
-      <PackageReference Include="Microsoft.AspNetCore.WebUtilities" Version="11.0.0" />
-      <PackageReference Include="Microsoft.Extensions.DependencyInjection" Version="11.0.0" />
+      <PackageReference Include="Microsoft.AspNetCore.WebUtilities" Version="11.0.1" />
+      <PackageReference Include="Microsoft.Extensions.DependencyInjection" Version="11.0.1" />
       <PackageReference Include="NodaTime" Version="3.3.7" />
       <PackageReference Include="RestSharp" Version="114.1.0" />
     </ItemGroup>
